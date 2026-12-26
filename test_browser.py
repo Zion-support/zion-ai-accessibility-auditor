@@ -1,5 +1,6 @@
 """Exercise the five-language local accessibility planning checklist."""
 from pathlib import Path
+from urllib.parse import urlsplit, unquote
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parent
@@ -41,7 +42,7 @@ with sync_playwright() as pw:
             page.wait_for_function("document.getElementById('count-0').textContent==='4'")
             assert counts()==["4","0","0"]
             page.locator(f".languages a[href='{next_file}']").click()
-            assert Path(page.url().split("#")[0]).name==next_file
+            assert Path(unquote(urlsplit(page.url).path)).name==next_file
             assert not errors, errors
             assert not remote, remote
             page.close()
