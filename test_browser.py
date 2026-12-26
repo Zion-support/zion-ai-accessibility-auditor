@@ -20,7 +20,7 @@ with sync_playwright() as pw:
             assert page.locator("link[rel=alternate]").count()==6
             assert page.locator(".languages a[aria-current=page]").get_attribute("hreflang")==code
             assert page.locator("a#discovery").get_attribute("href")==f"https://ziontechgroup.com/{k}/discovery/#dq"
-            assert page.locator("a#network").get_attribute("href")==f"https://ziontechgroup.com/zion-app-network/home-{k}.html"
+            assert page.locator("a#network").get_attribute("href")==f"https://ziontechgroup.com/zion-app-network/directory-{k}.html"
             assert page.locator("select").count()==4
             assert page.locator("label[for]").count()==4
             def counts(): return [page.locator(f"#count-{i}").inner_text() for i in range(3)]
