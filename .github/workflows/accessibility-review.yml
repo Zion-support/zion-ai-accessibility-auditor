@@ -1,0 +1,20 @@
+name: Accessibility planner review
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install Playwright and Chromium
+        run: |
+          python3 -m venv "$RUNNER_TEMP/accessibility-planner-qa"
+          "$RUNNER_TEMP/accessibility-planner-qa/bin/python" -m pip install playwright==1.62.0
+          "$RUNNER_TEMP/accessibility-planner-qa/bin/python" -m playwright install --with-deps chromium
+      - name: Test localized checklist and keyboard navigation
+        run: '"$RUNNER_TEMP/accessibility-planner-qa/bin/python" test_browser.py'
