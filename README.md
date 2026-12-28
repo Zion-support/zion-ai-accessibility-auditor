@@ -14,3 +14,12 @@ Use the companion local outline as a planning aid for human review of fictional 
 - [English](https://ziontechgroup.com/zion-ai-rfp-responder/#demo) · [Português (Brasil)](https://ziontechgroup.com/zion-ai-rfp-responder/index-pt-br.html#demo) · [Español](https://ziontechgroup.com/zion-ai-rfp-responder/index-es.html#demo) · [Français](https://ziontechgroup.com/zion-ai-rfp-responder/index-fr.html#demo) · [Deutsch](https://ziontechgroup.com/zion-ai-rfp-responder/index-de.html#demo)
 
 [Zion App Network repository](https://github.com/Zion-support/zion-app-network). Availability of separate apps and guide routes must be verified before quoting or making service commitments.
+
+## Separate human review of a fictional AI pilot
+
+If a completed keyboard test documents an unreachable human-review control, choose needs follow-up rather than evidence recorded for that area; document the observation, reviewer and next retest separately. Four evidence-recorded states do not signify conformance or pilot authorization. The separate AI pilot checklist asks how to request human review, but no values are transferred.
+- English: https://ziontechgroup.com/ai-compliance-auditor/#review
+- Português (Brasil): https://ziontechgroup.com/ai-compliance-auditor/pt/#review
+- Español: https://ziontechgroup.com/ai-compliance-auditor/es/#review
+- Français: https://ziontechgroup.com/ai-compliance-auditor/fr/#review
+- Deutsch: https://ziontechgroup.com/ai-compliance-auditor/de/#review
